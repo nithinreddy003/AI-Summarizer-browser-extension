@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Utility System</title>
+    <style>
+        body { font-family: Arial, sans-serif; width: 300px; }
+        .section { margin-top: 15px; border: 1px solid #ccc; padding: 10px; border-radius: 5px; }
+        button { margin-top: 10px; }
+        .response { margin-top: 10px; }
+        #tabs-container { margin-top: 10px; }
+        .tab-selection { margin: 10px 0; }
+        #comparison-result { margin-top: 10px; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <h2>Website Utility System</h2>
+
+    <!-- Summarization Section -->
+    <div id="summarization-section" class="section">
+        <h3>Summarization</h3>
+        <button id="summarize-btn">Summarize Current Page</button>
+        <div id="summarization-response" class="response"></div>
+    </div>
+
+    <!-- Comparison Section -->
+    <div id="comparison-section" class="section">
+        <h3>Comparison</h3>
+        <p>Select two tabs for comparison:</p>
+        <div id="tabs-container"></div>
+        <button id="compare-button" disabled>Compare Selected Tabs</button>
+        <div id="comparison-result" class="response"></div>
+    </div>
+
+    <!-- Query Section -->
+    <div id="query-section" class="section">
+        <h3>Query System</h3>
+        <input type="text" id="query-input" placeholder="Ask a question">
+        <button id="query-btn">Get Answer</button>
+        <div id="query-response" class="response"></div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
